@@ -4,6 +4,6 @@
   "devCommand": "next dev",
   "installCommand": "npm install",
   "env": {
-    "NEXT_PUBLIC_API_URL": "@spamshield_api_url"
-  }
+  "NEXT_PUBLIC_API_URL": "@spamshield_api_url"
+}
 }
