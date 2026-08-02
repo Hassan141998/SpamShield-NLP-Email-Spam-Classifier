@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Models (large binary artifacts — train locally / store via Git LFS or cloud storage)
+backend/models/*.pkl
+backend/models/*.h5
+backend/models/spam_bert/
+backend/models/bert_checkpoints/
+backend/data/raw/
+backend/spamshield.db
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+.env.local
+
+# misc
+.DS_Store
+*.log

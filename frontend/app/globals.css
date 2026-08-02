@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+body {
+  background-color: #060a10;
+  color: #e6ffcc;
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.font-mono-cw {
+  font-family: 'Courier New', monospace;
+}
+
+.scan-overlay {
+  position: relative;
+  overflow: hidden;
+}
+.scan-overlay::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, #aaff00, transparent);
+  animation: scanline 1.6s linear infinite;
+  box-shadow: 0 0 14px 2px rgba(170,255,0,0.7);
+}
+
+.suspicious {
+  color: #ff2b4e;
+  text-shadow: 0 0 6px rgba(255,43,78,0.8);
+  border-bottom: 1px dashed #ff2b4e;
+  cursor: help;
+  position: relative;
+}
+
+.suspicious .tooltip {
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity 0.15s ease;
+  position: absolute;
+  bottom: 130%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #0d131c;
+  border: 1px solid #ff2b4e;
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  white-space: nowrap;
+  z-index: 20;
+}
+
+.suspicious:hover .tooltip {
+  visibility: visible;
+  opacity: 1;
+}
