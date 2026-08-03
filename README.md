@@ -1,4 +1,4 @@
-# 🛡️ SpamShield — NLP Email Spam Classifier
+# 🛡️ SpamShield —  NLP Email Spam Classifier
 
 Full-stack spam detection app comparing **TF-IDF + Naive Bayes**, **LSTM**,
 and **DistilBERT**, with an ensemble mode, suspicious-word highlighting,
